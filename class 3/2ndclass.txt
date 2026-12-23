@@ -1,0 +1,11 @@
+hw -
+
+1 -  what are the difference between variables and identifires ?
+1 -  what are the difference between type and id ?
+
+
+Imp 
+
+list, set = mutable
+
+String , tuple = imutable

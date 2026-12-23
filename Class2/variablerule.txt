@@ -1,0 +1,7 @@
+rules of variables 
+
+
+1 - a variable can be alphanumeric characters and underscores, but can not start with a number.(case sensitive)
+2 - can't have spaces in variable names
+3 - variable names are case sensitie 
+4 - Can't use python Keywords as variable name
